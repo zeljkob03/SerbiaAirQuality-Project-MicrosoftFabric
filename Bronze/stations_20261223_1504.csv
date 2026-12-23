@@ -1,0 +1,88 @@
+station_id,station_name,station_code,latitude,longitude,municipality,station_type,operator,active,last_updated_utc,elevation_m,address,start_date,end_date,notes,network_id,network_code
+1,Kikinda Centar,RS1002A,45.821483,20.454008,Kikinda,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+2,Novi Sad Rumenačka,RS1007A,45.245065,19.84119,Novi Sad,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+3,Novi Sad Liman,RS1008A,45.238642,19.835704,Novi Sad ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+4,Beočin Centar,RS1009A,45.208386,19.721709,Beočin,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+5,Sremska Mitrovica,RS1010A,44.972185,19.609349,Sremska Mitrovica,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+6,Pančevo Sodara,RS1014A,44.862975,20.64429,Pančevo ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+7,Beograd Stari grad,RS1018A,44.82112,20.459113,Beograd ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+9,Beograd Novi Beograd,RS1023A,44.803179,20.400152,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+10,Beograd Mostar,RS1025A,44.798746,20.450184,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+11,Beograd Vračar,RS1026A,44.796959,20.475288,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+12,Beograd Zeleno brdo,RS1027A,44.786488,20.521715,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+13,Šabac,RS1028A,44.749781,19.693917,Šabac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+14,Kostolac,RS1030A,44.71749,21.173399,Kostolac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+15,Smederevo Centar,RS1032A,44.664084,20.926729,Smederevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+16,Obrenovac Centar,RS1033A,44.659478,20.204496,Obrenovac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+17,Smederevo Carina,RS1034A,44.652336,20.931675,Smederevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+18,Smederevo Radinac,RS1036A,44.618723,20.968773,Smederevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+20,Loznica,RS1038A,44.53224,19.214534,Loznica,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+22,Valjevo,RS1041A,44.273049,19.899006,Valjevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+24,Bor Brezonik,RS1043A,44.098064,22.091738,Bor,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+25,Bor Gradski park,RS1044A,44.076003,22.099514,Bor,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+26,Bor Institut RIM,RS1045A,44.059937,22.101434,Bor,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+27,Kragujevac,RS1046A,44.011573,20.925031,Kragujevac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+28,Kosjerić,RS1047A,44.002941,19.905174,Kosjerić,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+30,Zaječar,RS1049A,43.902072,22.273255,Zaječar,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+31,Čačak ,RS1050A,43.893316,20.345513,Čačak ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+32,Paraćin,RS1051A,43.859649,21.408121,Paraćin,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+33,Užice,RS1052A,43.854255,19.843181,Užice,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+34,Kraljevo,RS1053A,43.728017,20.693602,Kraljevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+35,Kruševac,RS1054A,43.58547,21.307667,Kruševac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+36,Kamenički Vis EMEP,RS1055G,43.404011,21.947746,Niš,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+37,Niš O.š. Sveti Sava,RS1056A,43.322554,21.919025,Niš,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+38,Niš IZJZ Niš,RS1057A,43.316552,21.913548,Niš,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+39,Kopaonik,RS1058A,43.28414,20.802102,Kopaonik,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+40,Vranje,RS1059A,42.54806388888889,21.90443611111111,Vranje,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+48,Beograd Krnjača,RS3012A,44.844288,20.49219,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+49,Beograd Zemun TB,RS3016A,44.835246,20.403299,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+50,Beograd Bulevar despota Stefana ,RS3020A,44.8168146768154,20.4699406027794,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+51,Beograd Omladinskih brigada ,RS3022A,44.805925,20.398811,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+53,Beograd Obrenovac,RS3031A,44.6699995831708,20.1973316073418,Obrenovac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+54,Beograd Obrenovac Ušće,RS3035A,44.629741,20.011135,Beograd Obrenovac Ušće,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+55,Beograd Lazarevac ,RS3040A,44.384113,20.265436,Lazarevac ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+56,Pančevo Cara Dušana,RS4013A,44.870226,20.648069,Pančevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,4,RS400A
+57,Pančevo Vatrogasni dom,RS4015A,44.8586504491852,20.6491014361382,Pančevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,4,RS400A
+58,Pančevo Vojlovica,RS4017A,44.8444518310066,20.669236779213,Pančevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,4,RS400A
+59,Pančevo Starčevo,RS4012A,44.808258,20.704773,Pančevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,4,RS400A
+60,Beograd Vinča,RS3019A,44.765339,20.619412,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+61,Beograd Dragiša Mišović,RS3021A,44.777237,20.457029,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+64,Beograd Jajinci,RS3034A,44.740492,20.485642,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+69,Veliki Crljeni,RS3038A,44.475808472534595,20.308914184570312,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+71,Novi Pazar,RS1060A,43.13963888,20.5135,Novi Pazar,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+72,Pančevo Mobilna Narodna bašta,RS4101A,44.868812,20.652131,Pančevo,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,14,RS410A
+73,Vršac,RS1011A,45.114459,21.295725,Vršac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+76,Bor Krivelj,RS1101A,44.137878,22.093133,Bor,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,17,RS110A
+77,Bor Slatina,RS1102A,44.040096,22.162871,Bor,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,17,RS110A
+78,Pirot,RS1201A,43.158173,22.592205,Pirot,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,18,RS120A
+80,Beograd Topčiderska zvezda,RS3023A,44.788646,20.444507,Beograd ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+81,Beograd Vračar Dom zdravlja,RS3025A,44.796427,20.486154,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+82,Beograd Bežanijska kosa,RS3026A,44.815028,20.3779,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+83,Beograd Banovo brdo,RS3027A,44.777284,20.409701,Beograd ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+84,Beograd Ada petlja,RS3029A,44.791445,20.425578,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+85,Beograd Surčin,RS3013A,44.7924,20.272734,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+86,Beograd Zemun Ugrinovačka,RS3010A,44.849212,20.377266,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+87,Beograd Borča,RS3011A,44.873952,20.446585,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+88,Beograd Franše d’Epere,RS3014A,44.794262,20.463173,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+89,Beograd Leštane,RS3015A,44.728534,20.580721,Beograd-Leštane,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+90,Beograd Stojčino brdo,RS3017A,44.776953,20.535435,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+91,Beograd Barajevo,RS3018A,44.58871,20.429121,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+92,Beograd Ada Ciganlija,RS3030A,44.790166,20.4169,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+93,Beograd Mladenovac,RS3032A,44.444047,20.696033,Beograd-Mladenovac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+94,Beograd Sopot,RS3033A,44.519807,20.578488,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+95,Beograd Rakovica,RS3036A,44.754935,20.463871,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+96,Beograd Mirijevo,RS3037A,44.789792,20.538598,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+97,Beograd na vodi,RS3039A,44.811892,20.450132,Beograd,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+98,Beograd Danijelova,RS3041A,44.782294,20.479144,Beograd ,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,3,RS300A
+100,Subotica,RS1001A,46.09249470438643,19.6675409563309,Subotica,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+101,Kosjerić 2,RS1031A,43.997889,19.908601,Kosjerić,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+102,Leskovac,RS1068A,43.00289,21.933122,Leskovac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+103,Inđija,RS1003A,45.050172,20.081083,Inđija,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+104,Požega,RS1063A,43.843801,20.031165,Požega,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+105,Bor  8. marta,RS1062A,44.058911,22.114087,Bor1,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+106,Niš Dimitrija Leka,RS1067A,43.310017,21.863242,Niš,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+107,Čačak Vrtić Kolibri,RS1064A,43.86829561011328,20.365739615755842,Čačak,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+108,Prokuplje,RS1065A,43.24204458039842,21.606623428248017,Prokuplje,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+109,Jagodina,RS1066A,43.971569,21.259448,Jagodina,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,1,RS100A
+1042,Šabac ZJZ,RS1701A,44.751968,19.703488,Šabac,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,25,RS170A
+1066,Negotin,RS1901A,44.229672,22.531703,Negotin,,Agencija za zaštitu životne sredine SEPA,true,2026-12-23T01:20:15Z,,,,,,28,RS190A
